@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azulejista Grittz - Instalação de Azulejos, Porcelanato e Revestimentos</title>
+    <meta name="description" content="Azulejista Grittz oferece serviços profissionais de instalação de azulejos, porcelanatos e revestimentos. Especialistas em pisos, paredes e projetos completos. Solicite seu orçamento!">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #1a1a1a;
+            background-color: #f7f7f7;
+            overflow-x: hidden; /* Evita a barra de rolagem horizontal */
+        }
+        .text-gold {
+            color: #b38a44;
+        }
+        .bg-gold {
+            background-color: #b38a44;
+        }
+        .border-gold {
+            border-color: #b38a44;
+        }
+        .hover-gold:hover {
+            color: #b38a44;
+            border-color: #b38a44;
+        }
+        .hover-bg-gold:hover {
+            background-color: #b38a44;
+        }
+        .fixed-whatsapp {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 50;
+            transition: transform 0.3s ease-in-out;
+        }
+        .fixed-whatsapp:hover {
+            transform: scale(1.1);
+        }
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Custom scrollbar for a touch of elegance */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #b38a44;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a37a34;
+        }
+
+        /* Animação para Fade In no banner */
+        .fade-in {
+            animation: fadeIn 1s ease-in-out forwards;
+            opacity: 0;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Animação para Fade In e Slide Up ao rolar a página */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+            transition-delay: 0.2s;
+        }
+        .fade-in-up.animate {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Animação de hover para botões */
+        .animated-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" xintegrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9I22J1T64wz9g7iL5xYxL9gJ79d0A4tFzI+xLq5t2gK9t7z10+Qc+p5V46Q==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <a href="https://wa.me/5541997411540" target="_blank" class="fixed-whatsapp p-4 bg-green-500 text-white rounded-full shadow-lg flex items-center justify-center transition-transform duration-300">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <header class="bg-white shadow-sm sticky top-0 z-40">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2">
+                <span class="text-2xl font-bold text-gray-800">Azulejista <span class="text-gold">Grittz</span></span>
+            </a>
+            <div class="hidden md:flex space-x-8 text-gray-600 font-medium">
+                <a href="#catalogo" class="hover-gold transition duration-300">Serviços</a>
+                <a href="#depoimentos" class="hover-gold transition duration-300">Depoimentos</a>
+                <a href="#sobre" class="hover-gold transition duration-300">Sobre Nós</a>
+                <a href="#contato" class="hover-gold transition duration-300">Contato</a>
+            </div>
+            <a href="#contato" class="hidden md:block px-6 py-2 border border-gold text-gold font-medium rounded-full hover-bg-gold hover:text-white transition duration-300 animated-button">
+                Orçamento
+            </a>
+            <div class="md:hidden">
+                <button id="menu-button" class="text-gray-800 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg py-4">
+            <a href="#catalogo" class="block px-6 py-2 text-gray-600 hover:bg-gray-100 transition duration-300">Serviços</a>
+            <a href="#depoimentos" class="block px-6 py-2 text-gray-600 hover:bg-gray-100 transition duration-300">Depoimentos</a>
+            <a href="#sobre" class="block px-6 py-2 text-gray-600 hover:bg-gray-100 transition duration-300">Sobre Nós</a>
+            <a href="#contato" class="block px-6 py-2 text-gray-600 hover:bg-gray-100 transition duration-300">Contato</a>
+            <a href="#contato" class="block mx-6 mt-4 py-2 text-center text-gold border border-gold rounded-full hover:bg-gold hover:text-white transition duration-300 animated-button">Solicitar Orçamento</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="relative h-screen bg-cover bg-center flex items-center justify-center text-white" style="background-image: url('https://placehold.co/1920x1080/0d131f/b38a44?text=Seu+novo+piso%2C+perfeito');">
+            <div class="absolute inset-0 bg-black opacity-50"></div>
+            <div class="relative z-10 text-center px-4 fade-in">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">
+                    Seu espaço, do seu jeito.
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 font-medium">
+                    Serviços de azulejista que transformam o seu lar.
+                </p>
+                <a href="#contato" class="px-8 py-3 bg-gold text-white font-semibold rounded-full shadow-lg transform transition-transform duration-300 hover:scale-105">
+                    Solicitar Orçamento
+                </a>
+            </div>
+        </section>
+
+        <section id="destaques" class="py-16 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 fade-in-up">Qualidade em cada detalhe.</h2>
+                <p class="text-gray-600 mb-12 max-w-2xl mx-auto fade-in-up">Conheça nossos serviços de alta qualidade que combinam técnica, precisão e beleza.</p>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="relative group overflow-hidden rounded-lg shadow-lg fade-in-up">
+                        <img src="C:\Users\grubecm\Documents\site\1.png" alt="Instalação de porcelanato em piso" class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <div class="text-white text-center">
+                                <h3 class="text-2xl font-bold mb-2">Instalação de Porcelanato</h3>
+                                <p class="mb-4">Acabamento impecável e alta durabilidade para o seu piso.</p>
+                                <a href="#catalogo" class="px-4 py-2 border border-white text-white rounded-full font-medium hover:bg-white hover:text-gray-800 transition duration-300 animated-button">
+                                    Ver Detalhes
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="relative group overflow-hidden rounded-lg shadow-lg fade-in-up">
+                        <img src="C:\Users\grubecm\Documents\site\banheiro.png" alt="Revestimento de parede de banheiro" class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <div class="text-white text-center">
+                                <h3 class="text-2xl font-bold mb-2">Revestimento de Banheiro</h3>
+                                <p class="mb-4">Renove seu banheiro com um visual moderno e sofisticado.</p>
+                                <a href="#catalogo" class="px-4 py-2 border border-white text-white rounded-full font-medium hover:bg-white hover:text-gray-800 transition duration-300 animated-button">
+                                    Ver Detalhes
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative group overflow-hidden rounded-lg shadow-lg fade-in-up">
+                        <img src="C:\Users\grubecm\Documents\site\cozinha.png" alt="Piso de cozinha com azulejos" class="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <div class="text-white text-center">
+                                <h3 class="text-2xl font-bold mb-2">Piso e Parede de Cozinha</h3>
+                                <p class="mb-4">Soluções inteligentes e duradouras para sua cozinha.</p>
+                                <a href="#catalogo" class="px-4 py-2 border border-white text-white rounded-full font-medium hover:bg-white hover:text-gray-800 transition duration-300 animated-button">
+                                    Ver Detalhes
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="catalogo" class="py-16">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 fade-in-up">Nossos Serviços Completos</h2>
+                <p class="text-gray-600 mb-12 max-w-2xl mx-auto fade-in-up">Explore nossa gama de serviços com materiais de alta qualidade e acabamento impecável.</p>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition-transform duration-300 hover:scale-105 fade-in-up">
+                        <img src="C:\Users\grubecm\Documents\site\instalacao.png" alt="Instalação de porcelanato" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">Instalação de Porcelanato</h3>
+                            <p class="text-gray-600 text-sm mb-4">Trabalho detalhado para garantir a perfeição do seu porcelanato.</p>
+                            <a href="#contato" class="inline-block px-6 py-2 border border-gold text-gold font-medium rounded-full hover:bg-gold hover:text-white transition duration-300 animated-button">
+                                Peça o seu agora
+                            </a>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition-transform duration-300 hover:scale-105 fade-in-up">
+                        <img src="C:\Users\grubecm\Documents\site\banheiro2.png" alt="Revestimento de banheiro" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">Revestimento de Banheiros</h3>
+                            <p class="text-gray-600 text-sm mb-4">Do piso ao teto, transforme seu banheiro em um ambiente de luxo.</p>
+                            <a href="#contato" class="inline-block px-6 py-2 border border-gold text-gold font-medium rounded-full hover:bg-gold hover:text-white transition duration-300 animated-button">
+                                Solicitar orçamento
+                            </a>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition-transform duration-300 hover:scale-105 fade-in-up">
+                        <img src="C:\Users\grubecm\Documents\site\pisos.png" alt="Instalação de azulejos" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">Pisos e Azulejos em Geral</h3>
+                            <p class="text-gray-600 text-sm mb-4">Trabalhamos com todos os tipos de revestimentos para sua casa ou escritório.</p>
+                            <a href="#contato" class="inline-block px-6 py-2 border border-gold text-gold font-medium rounded-full hover:bg-gold hover:text-white transition duration-300 animated-button">
+                                Peça o seu agora
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="depoimentos" class="py-16 bg-gray-100">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 fade-in-up">O que dizem nossos clientes</h2>
+                <p class="text-gray-600 mb-12 max-w-2xl mx-auto fade-in-up">A satisfação dos nossos clientes é o nosso maior objetivo. Conheça algumas histórias de sucesso.</p>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-lg shadow-md text-gray-700 transform transition-transform duration-300 hover:scale-105 fade-in-up">
+                        <p class="mb-4 italic">"Estou completamente apaixonado pelo meu novo piso de porcelanato. O trabalho ficou incrível e a qualidade do serviço superou todas as minhas expectativas!"</p>
+                        <div class="flex items-center justify-center">
+                            <div class="text-gold text-2xl mr-2">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <span class="font-semibold text-gray-800">- João Silva</span>
+                        </div>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-md text-gray-700 transform transition-transform duration-300 hover:scale-105 fade-in-up">
+                        <p class="mb-4 italic">"O revestimento do meu banheiro ficou perfeito. O atendimento foi impecável e a entrega foi super rápida. Recomendo a todos!"</p>
+                        <div class="flex items-center justify-center">
+                            <div class="text-gold text-2xl mr-2">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <span class="font-semibold text-gray-800">- Maria Ferreira</span>
+                        </div>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-md text-gray-700 transform transition-transform duration-300 hover:scale-105 fade-in-up">
+                        <p class="mb-4 italic">"A equipe foi muito atenciosa e me ajudou a escolher o melhor material para a minha cozinha. O resultado final é espetacular!"</p>
+                        <div class="flex items-center justify-center">
+                            <div class="text-gold text-2xl mr-2">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <span class="font-semibold text-gray-800">- Carlos Mendes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="py-16 bg-white">
+            <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1 fade-in-up">
+                    <img src="https://images.unsplash.com/photo-1589182390895-c2662c125d88?q=80&w=2070&auto=format&fit=crop" alt="Imagem de um azulejista trabalhando" class="rounded-lg shadow-lg">
+                </div>
+                <div class="order-1 md:order-2 fade-in-up">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Sobre a Azulejista Grittz</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Somos uma empresa especializada em transformar ambientes através da instalação de azulejos e porcelanatos de alta qualidade. Com anos de experiência no mercado, a Azulejista Grittz se dedica a oferecer soluções de design e aplicação inteligentes para cada cliente.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Nosso compromisso é com a excelência, desde a escolha da matéria-prima até o acabamento final. Acreditamos que seu lar deve refletir sua personalidade e estilo, e é por isso que cada projeto é tratado com a máxima atenção e cuidado.
+                    </p>
+                    <a href="#contato" class="inline-block px-6 py-3 bg-gold text-white font-semibold rounded-full hover:bg-black transition duration-300 animated-button">
+                        Conheça nossos diferenciais
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="py-16 bg-gray-100">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 fade-in-up">Fale Conosco</h2>
+                <p class="text-gray-600 mb-12 max-w-2xl mx-auto fade-in-up">Preencha o formulário abaixo para solicitar um orçamento ou tirar suas dúvidas. Retornaremos o contato o mais breve possível.</p>
+                <div class="max-w-lg mx-auto bg-white p-8 rounded-lg shadow-md fade-in-up">
+                    <form id="contact-form">
+                        <div class="mb-4">
+                            <input type="text" id="name" name="name" placeholder="Seu nome completo" required class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-gold transition duration-300">
+                        </div>
+                        <div class="mb-4">
+                            <input type="email" id="email" name="email" placeholder="Seu e-mail" required class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-gold transition duration-300">
+                        </div>
+                        <div class="mb-4">
+                            <input type="tel" id="phone" name="phone" placeholder="Seu telefone" required class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-gold transition duration-300">
+                        </div>
+                        <div class="mb-6">
+                            <textarea id="message" name="message" rows="4" placeholder="Sua mensagem ou detalhes do projeto..." required class="w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-gold transition duration-300"></textarea>
+                        </div>
+                        <button type="submit" class="w-full px-6 py-3 bg-gold text-white font-semibold rounded-full shadow-lg hover:bg-black transition duration-300 animated-button">
+                            Enviar Mensagem
+                        </button>
+                    </form>
+                    <div id="form-message" class="mt-4 text-center text-sm font-semibold hidden"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-6">
+                <div class="mb-4 md:mb-0">
+                    <h4 class="text-2xl font-bold text-gold">Azulejista Grittz</h4>
+                    <p class="text-gray-400 mt-2">Transformando espaços com qualidade e precisão.</p>
+                </div>
+                <div class="flex space-x-6 text-xl">
+                    <a href="#" class="hover-gold transition duration-300"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="hover-gold transition duration-300"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover-gold transition duration-300"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <hr class="border-gray-700 mb-6">
+            <p class="text-gray-500 text-sm">
+                &copy; <span id="current-year"></span> Azulejista Grittz. Todos os direitos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Lógica para o menu mobile
+        const menuButton = document.getElementById('menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Fechar o menu ao clicar em um link
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Atualizar o ano no footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+        
+        // Lógica para o formulário de contato
+        const contactForm = document.getElementById('contact-form');
+        const formMessage = document.getElementById('form-message');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            formMessage.textContent = 'Mensagem enviada com sucesso! Em breve entraremos em contato.';
+            formMessage.classList.remove('hidden');
+            formMessage.classList.add('text-green-600');
+            contactForm.reset();
+        });
+
+        // Cria um observador para detectar quando elementos entram na viewport
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                    observer.unobserve(entry.target); // Deixa de observar após a animação
+                }
+            });
+        }, {
+            root: null, // Observa a viewport
+            threshold: 0.1 // 10% do elemento visível já dispara a animação
+        });
+
+        // Seleciona todos os elementos com a classe 'fade-in-up' e os observa
+        document.querySelectorAll('.fade-in-up').forEach(element => {
+            observer.observe(element);
+        });
+
+        // Adiciona a animação de fade-in ao banner
+        document.querySelector('.fade-in').classList.add('animate');
+
+    </script>
+</body>
+</html>
